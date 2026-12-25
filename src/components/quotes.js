@@ -11,7 +11,7 @@ const Quote = () => {
     const fetchQuote = async () => {
       try {
         const category = 'men';
-        const apiKey = '0DY4H1KwPw4hMxbGwTy0QA==q4jslPWDGXAxSLbc';
+        const apiKey = process.env.REACT_APP_API_NINJAS_KEY;
         const response = await fetch(
           `https://api.api-ninjas.com/v1/quotes?category=${category}`,
           {
